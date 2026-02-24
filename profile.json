@@ -1,0 +1,17 @@
+{
+  "name": "Jan Novák",
+  "skills": [
+    "PHP 8",
+    "Server-Side Rendering",
+    "HTML5",
+    "CSS3",
+    "Git & GitHub",
+    "MySQL"
+  ],
+  "projects": [
+    "IT Profil 3.0 (SSR verze)",
+    "E-shopový košík v PHP",
+    "Osobní blogovací systém",
+    "API pro správu úkolů"
+  ]
+}
